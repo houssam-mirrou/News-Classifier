@@ -1,0 +1,5 @@
+{
+  "dataset": "AG News",
+  "num_classes": 4,
+  "max_sequence_length": 200
+}
