@@ -1,14 +1,43 @@
-.venv/
+
+# Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
 .ipynb_checkpoints/
 
-# Local data and generated outputs
+# Dataset
 data/raw/*
-!data/raw/.gitkeep
 data/processed/*
+!data/raw/.gitkeep
 !data/processed/.gitkeep
-artifacts/*.model
-artifacts/*.keras
+
+# Model artifacts
+*.keras
+*.h5
+*.weights.h5
+*.model
+*.bin
+*.vec
+
+# Generated results
 results/figures/*
-!results/figures/.gitkeep
+results/*.csv
+
+# Local configurations
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
