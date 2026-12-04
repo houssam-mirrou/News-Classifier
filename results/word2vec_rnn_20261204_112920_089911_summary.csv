@@ -1,0 +1,5 @@
+model,trainable,best_epoch,validation_accuracy,validation_loss
+skipgram_finetuned,True,3,0.9067500233650208,0.3086790442466736
+skipgram_frozen,False,5,0.890583336353302,0.32267332077026367
+cbow_finetuned,True,5,0.8740833401679993,0.3965134620666504
+cbow_frozen,False,3,0.8568333387374878,0.4699529707431793

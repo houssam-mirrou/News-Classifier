@@ -1,0 +1,10 @@
+comparison,status,validation_accuracy_delta_pp,test_accuracy_delta_pp,test_precision_macro_delta_pp,test_recall_macro_delta_pp,test_f1_macro_delta_pp
+Keras Embedding to Word2Vec CBOW (SimpleRNN),Missing saved classifier,,,,,
+Keras Embedding to Word2Vec Skip-Gram (SimpleRNN),Missing saved classifier,,,,,
+Keras Embedding to Word2Vec Skip-Gram (LSTM),Missing saved classifier,,,,,
+SimpleRNN to LSTM (Keras Embedding),Missing saved classifier,,,,,
+"SimpleRNN to LSTM (Word2Vec Skip-Gram, fine-tuned)",Evaluated,1.908333333333334,2.1184210526315805,2.024892607426343,2.1184210526315805,2.0999117889249352
+CBOW to Skip-Gram (frozen),Evaluated,3.3749999999999947,3.499999999999992,3.4318141243077194,3.500000000000003,3.471771772696619
+CBOW to Skip-Gram (fine-tuned),Evaluated,3.266666666666662,2.960526315789469,3.04101971284213,2.960526315789469,3.037031720293737
+Frozen to fine-tuned (CBOW),Evaluated,1.7249999999999988,2.157894736842103,2.14858550519047,2.157894736842114,2.0902723726288097
+Frozen to fine-tuned (Skip-Gram),Evaluated,1.6166666666666663,1.61842105263158,1.7577910937248808,1.61842105263158,1.6555323202259276
