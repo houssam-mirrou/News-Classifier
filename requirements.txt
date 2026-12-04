@@ -1,8 +1,28 @@
-jupyter
-matplotlib
+
+# Dataset
+datasets
+
+# Data manipulation
 numpy
 pandas
+
+# Visualization
+matplotlib
+seaborn
+wordcloud
+
+# Machine Learning
 scikit-learn
+
+# Deep Learning
 tensorflow
+
+# NLP
 gensim
-datasets
+
+# Application
+streamlit
+
+# Notebooks
+jupyter
+ipykernel
