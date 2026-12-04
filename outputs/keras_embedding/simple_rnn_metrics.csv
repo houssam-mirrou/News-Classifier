@@ -1,0 +1,2 @@
+model,test_loss,test_accuracy
+SimpleRNN,0.5092598795890808,0.8740789294242859

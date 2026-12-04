@@ -1,5 +1,9 @@
 {
-  "dataset": "AG News",
-  "num_classes": 4,
-  "max_sequence_length": 200
+    "min_frequency": 5,
+    "max_length": 75,
+    "pad_token": "<PAD>",
+    "oov_token": "<OOV>",
+    "pad_index": 0,
+    "oov_index": 1,
+    "vocabulary_size": 27079
 }

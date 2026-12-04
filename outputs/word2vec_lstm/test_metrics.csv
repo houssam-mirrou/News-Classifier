@@ -1,0 +1,2 @@
+model,test_loss,test_accuracy
+Word2Vec Skip-gram + LSTM,0.2322731614112854,0.9203947186470032
