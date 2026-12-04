@@ -1,0 +1,2 @@
+model,test_loss,test_accuracy
+LSTM,0.3676450848579407,0.9046052694320679
