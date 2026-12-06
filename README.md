@@ -32,3 +32,20 @@ python -m pip install -r requirements.txt
 Place the dataset in `data/raw/` before running the notebooks. The notebooks
 currently provide workflow starting points; implement and run each stage to
 produce processed data, trained models, and evaluation results.
+
+## Run the Streamlit app
+
+From the project root with the environment activated, run:
+
+```bash
+python -m streamlit run app.py
+```
+
+Paste an English headline or article and select **Classify** to see its
+predicted category and the model's confidence.
+
+The app uses the trained Word2Vec Skip-gram LSTM. It loads
+`artifacts/04_word2vec_lstm/word2vec_lstm.keras` when present, or the
+checkpoint already in `outputs/word2vec_lstm/`. It reads the vocabulary
+alongside the checkpoint and uses the configuration and labels from
+`artifacts/04_word2vec_lstm/`.

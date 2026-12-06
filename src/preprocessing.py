@@ -1,8 +1,17 @@
 """Text and label preprocessing helpers for AG News."""
 
+import html
 import re
 
 import numpy as np
+
+
+def normalize_text(text):
+    """Apply the text cleanup used in the preprocessing notebook."""
+    text = text.replace("#39;", "'").replace("quot;", '"')
+    text = html.unescape(text)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text.lower()).strip()
 
 
 def tokenize_text(text):
